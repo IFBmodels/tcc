@@ -1,5 +1,8 @@
 # IFB TCC model
 
+> [!CAUTION]
+> **DEPRECIADO: use o [modelo novo][https://github.com/IFBModelos/tcc-ifb-novo]**
+
 ## Live Preview:
   The live preview is available in the ShareLatex website (Might be a few minor version behind)
   
