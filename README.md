@@ -1,7 +1,7 @@
 # IFB TCC model
 
 > [!CAUTION]
-> **DEPRECIADO: use o [modelo novo](https://github.com/IFBModels/tcc-ifb-novo) a partir de 2027/1 **
+> **DEPRECIADO: use o [modelo novo](https://github.com/IFBModels/tcc-ifb-novo) a partir de 2027/1**
 
 ## Live Preview:
   The live preview is available in the ShareLatex website (Might be a few minor version behind)
